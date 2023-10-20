@@ -1,7 +1,7 @@
 
 # Managing & Supporting Systems
 
-## Day-to-day activities, tasks and tools in IT system management and support
+## Day-to-day activities, tasks, and tools in IT system management and support
 
 ## Access Controls
 
