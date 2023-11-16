@@ -30,7 +30,7 @@ Access controls serve various purposes. They protect confidentiality by ensuring
 
 ### What is antivirus?
 
-Antivirus Software is a type of program that protects your system from malicious software like Viruses, trojans and worms. It does this by scanning files and matching any potential threats to a database of known threats, if they match the antivirus software isolates and removes the threat. It is your responsibility to keep the software up to date and set it to automatically scan new files that have been downloaded from the internet, external hard drives, SD cards and other types of removable media.
+Antivirus Software is a type of program that protects your system from malicious software like Viruses, trojans, and worms. It does this by scanning files and matching any potential threats to a database of known threats, if they match the antivirus software isolates and removes the threat. It is your responsibility to keep the software up to date and set it to automatically scan new files that have been downloaded from the internet, external hard drives, SD cards, and other types of removable media.
 
 ### Why use antivirus software?
 
