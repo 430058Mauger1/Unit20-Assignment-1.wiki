@@ -36,7 +36,7 @@ Antivirus Software is a type of program that protects your system from malicious
 
 One reason you need to be using antivirus software is because it prevents malicious software from getting onto your system and detects any malicious software on your system then removes it. The number of malicious software attacks is increasing according to [SONICWALL](https://www.sonicwall.com/news/2023-sonicwall-cyber-threat-report-casts-new-light-on-shiftin) and [Statista](https://www.statista.com/statistics/873097/malware-attacks-per-year-worldwide/#:~:text=During%202022%2C%20the%20worldwide%20number,were%20reported%20across%20the%20globe.) The total number of malware attacks in the world in 2022 increased by 2% from the year before so having antivirus software is only becoming more crucial. According to [safetydetectives](https://www.safetydetectives.com) and [to10antivirusesuk](https://top10antivirus-uk.com/?gclid=Cj0KCQjw7JOpBhCfARIsAL3bobdMHFq-9DrzOh_3576o_5je3e-9oOSm7_QzSMPlgEUfomDV55e2ffsaAjE9EALw_wcB) antivirus software like [Norton Antivirus](https://uk.norton.com) have a 100% malware detection rate meaning they offer good protection against threats to your system.
 
-Not having an antivirus installed leaves your computer vulnerable to threats like malware infections, malware can cause lots of problems like unwanted ads that could affect your internet connection, lead to theft of personal information, and data loss. Malware could also potentially infect other devices on your network if the infected software is transferred which is another reason why having antivirus software is important.
+Not having an antivirus installed leaves your computer vulnerable to threats like malware infections, malware can cause lots of problems like unwanted ads that could affect your internet connection, theft of personal information, and data loss. Malware could also potentially infect other devices on your network if the infected software is transferred which is another reason why having antivirus software is important.
 
 Other additional features included with antivirus software's premium service are email filtering, firewall protection, and web browsing security which all offer even more protection.
 
@@ -58,7 +58,7 @@ Firewalls also prevent unauthorised access to the network, which can help preven
 
 ### What is an IT security policy?
 
-An IT security policy is a document which outlines an organisation's rules and guidelines meant to maintain the confidentiality, availability and integrity of its systems and data. These guidelines and rules must be adhered to by staff members in order to safeguard the company's assets from illegal access, use, or deletion.
+An IT security policy is a document which outlines an organisation's rules and guidelines meant to maintain the confidentiality, availability and integrity of its systems and data. These guidelines and rules must be adhered to by staff members in order to safeguard the company's assets.
 
 ### Why have an IT security policy?
 
@@ -101,7 +101,7 @@ Drive mapping is when a network drive (a shared folder or directory located on a
 
 ### Why should drive mapping be used?
 
-Drive mapping simplifies access to network resources enabling users to access resources like files and folders stored in remote locations as if they were on their local computer This is useful for businesses that need to share resources across multiple computers and enables users to be more productive.
+Drive mapping simplifies access to network resources enabling users to access resources like files and folders stored in remote locations as if they were on their local computer. This is useful for users who need to share resources across multiple computers and enables them to be more productive.
 
 ## Software tools
 
@@ -118,7 +118,7 @@ Some VNC Software include:
 
 ### Network monitoring software
 
-A system or kind of software called network monitoring software is made specifically to monitor, manage, and analyse computer networks. Network monitoring software is critical for managing and maintaining network infrastructure. Network administrators can use network monitoring software to analyse network traffic patterns, identify potential security threats and detect device or connection failures or issues such as traffic bottlenecks that limit data flow. Because of this network monitoring software is useful for ensuring the performance, security, and reliability of a network.
+Network monitoring software is made specifically to monitor, manage, and analyse computer networks making it critical for managing and maintaining networks. Network monitoring software is useful for ensuring the security, performance, and reliability of a network because network administrators can use network monitoring software to analyse network traffic patterns, identify potential security threats and detect device or connection failures or issues such as traffic bottlenecks that limit data flow.
 
 ### Fault log databases and report forms
 
