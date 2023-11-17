@@ -147,6 +147,6 @@ Software licences often prevent unauthorised redistribution which can reduce the
 
 Mapped drives can have serious impacts on security. If the mapped drives are not properly secured they could be accessed by unauthorised parties which could lead to potential deletion or modification. Drive mapping is also dependent on a network connection, if the network goes down you will be unable to access the mapped resources.
 
-Drive imaging is good for security because it offers good data protection. In the event of hardware failure or other issues, it enables quick efficient recovery times which is crucial for businesses and organisations. However, if the image itself is not secured it could lead to unauthorised access and compromise confidential information.
+Drive imaging is good for security and performance because it offers good data protection. In the event of hardware failure or other issues, it enables quick efficient recovery times which is crucial for businesses and organisations. However, if the image itself is not secured it could lead to unauthorised access and compromise confidential information.
 
 In conclusion, I believe it is necessary to find a balance between security and performance when deciding what tools and activities to use when managing and supporting an IT system. Security should not affect performance or usability and security should not be sacrificed for better performance or usability.
