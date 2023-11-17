@@ -76,7 +76,7 @@ A software license is a legal agreement outlining the terms and conditions in wh
 
 A software license provides legal clarity for both licensor and licensee helping them both to understand their rights and obligations.
 
-Software licenses also help when ensuring compliance with legal and ethical standards. They enforce rules related to data protection, security, and other regulatory requirements. Organizations that use software often need to comply with these rules to avoid legal issues. [In 2015](https://www.theverge.com/2015/1/29/7948241/forever-21-pirating-photoshop-adobe-corel-autodesk) Adobe filed a lawsuit against Forever 21 for $4 billion for using pirated software including photoshop highlighting the importance of software licenses.
+Software licenses help when ensuring compliance with legal and ethical standards. They enforce rules related to data protection, security, and other regulatory requirements. Organizations that use software often need to comply with these rules to avoid legal issues. [In 2015](https://www.theverge.com/2015/1/29/7948241/forever-21-pirating-photoshop-adobe-corel-autodesk) Adobe filed a lawsuit against Forever 21 for $4 billion for using pirated software including photoshop highlighting the importance of software licenses.
 
 Software licenses also protect the developer's intellectual Property Rights based on copyright laws making it clear who owns the software and how it can be used by others.
 
